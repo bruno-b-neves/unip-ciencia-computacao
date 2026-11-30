@@ -85,3 +85,9 @@ CREATE TABLE Adocao (
     FOREIGN KEY (id_animal) REFERENCES Animal(id)
 );
 GO
+
+
+USE BellaNapoli;
+GO
+
+SELECT * FROM Pizza;
