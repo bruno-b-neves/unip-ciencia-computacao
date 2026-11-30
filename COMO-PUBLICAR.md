@@ -13,6 +13,7 @@ Endereços previstos após publicar:
 - [Catálogo de aprendizados](https://bruno-b-neves.github.io/unip-ciencia-computacao/)
 - [Livro de Circuitos Lógicos](https://bruno-b-neves.github.io/unip-ciencia-computacao/circuitos-logicos/)
 - [Livro de Introdução à Programação Estruturada](https://bruno-b-neves.github.io/unip-ciencia-computacao/introducao-programacao-estruturada/)
+- [Livro de Programação Orientada a Objetos](https://bruno-b-neves.github.io/unip-ciencia-computacao/programacao_orientada_objetos/)
 - [Livro de Banco de Dados](https://bruno-b-neves.github.io/unip-ciencia-computacao/banco-de-dados/)
 
 O envio de alterações para `main` atualiza todo o site. Não há uma publicação separada para cada disciplina: todos os livros disponíveis são incluídos no mesmo site, em subpastas. A disponibilidade efetiva depende da execução bem-sucedida do GitHub Actions.
@@ -79,3 +80,9 @@ Para conferir os modelos lógicos e a integridade do novo livro:
 ```sh
 node --test tests/circuitos-logic.test.cjs
 ```
+
+## Livro de Programação Orientada a Objetos
+
+Os fontes ficam em `programacao_orientada_objetos/roteiro01` até `roteiro08`. A pasta usa sublinhados para corresponder aos pacotes Java. O leitor carrega os arquivos `.java` diretamente, exibindo o código atualizado sem duplicá-lo nos READMEs.
+
+Edite os READMEs para atualizar as explicações. Ao acrescentar arquivos ou roteiros, atualize também a lista `chapters` em `programacao_orientada_objetos/book/book.js` e o sumário do README principal. O catálogo e o workflow existente incluem o livro na publicação.

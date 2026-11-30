@@ -38,13 +38,14 @@
       ]
     },
     {
-      "path": "programacao-orientada-objetos",
+      "path": "programacao_orientada_objetos",
       "title": "Programação Orientada a Objetos",
       "semester": 2,
-      "description": "Espaço reservado para reunir conceitos, exercícios e registros da disciplina de orientação a objetos.",
+      "description": "Oito roteiros em Java: classes, herança, coleções, polimorfismo, exceções e threads, com leitura e download dos códigos.",
       "topics": [
-        "Programação",
-        "Orientação a objetos"
+        "Java",
+        "Orientação a objetos",
+        "Threads"
       ]
     },
     {

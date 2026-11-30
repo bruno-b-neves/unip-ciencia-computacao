@@ -14,7 +14,7 @@ Meus estudos em Ciência da Computação na UNIP, organizados em livros por disc
 ### 2º semestre
 
 - **[Banco de Dados](banco-de-dados/README.md):** oito roteiros de modelagem, consultas SQL, views, procedures e controle de acesso.
-- **Programação Orientada a Objetos:** em preparação.
+- **[Programação Orientada a Objetos](programacao_orientada_objetos/README.md):** oito roteiros em Java, de classes e herança a exceções, threads e sincronização.
 
 ### 3º semestre
 
