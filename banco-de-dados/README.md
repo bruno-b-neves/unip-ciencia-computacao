@@ -1,9 +1,5 @@
 # Banco de Dados
 
-<div align="center">
-  <img src="images/database.jpeg" alt="Capa da disciplina de Banco de Dados" />
-</div>
-
 <div class="book-entry">
   <a href="../README.md">← Todos os aprendizados</a> ·
   <a href="https://bruno-b-neves.github.io/unip-ciencia-computacao/banco-de-dados/">📖 Ler em formato de livro</a> · Disponível após ativar o GitHub Pages.
